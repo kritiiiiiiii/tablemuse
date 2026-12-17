@@ -1,0 +1,121 @@
+guest_id,name,group_id,relationship,is_elderly,wheelchair_accessible,vip_status,dietary_notes,attendance_status
+G001,Neha Kapoor,FAM-SHARMA,Bride Family,True,False,True,Vegetarian,confirmed
+G002,Sneha Rao,FAM-SHARMA,Bride Family,False,False,True,Vegan,confirmed
+G003,Aditi Iyer,FAM-SHARMA,Bride Family,False,False,True,Gluten-Free,confirmed
+G004,Ananya Kulkarni,FAM-SHARMA,Bride Family,False,False,False,Nut-Free,confirmed
+G005,Kavita Kapoor,FAM-SHARMA,Bride Family,True,True,False,Jain,confirmed
+G006,Sunita Rao,FAM-SHARMA,Bride Family,False,False,False,,confirmed
+G007,Kamla Iyer,FAM-SHARMA,Bride Family,False,False,False,,confirmed
+G008,Meera Kulkarni,FAM-SHARMA,Bride Family,False,False,False,Vegetarian,confirmed
+G009,Pooja Kapoor,FAM-SHARMA,Bride Family,True,False,False,Vegan,confirmed
+G010,Ritu Rao,FAM-SHARMA,Bride Family,False,False,False,Gluten-Free,confirmed
+G011,Lata Iyer,FAM-SHARMA,Bride Family,False,False,False,Nut-Free,confirmed
+G012,Priya Kulkarni,FAM-SHARMA,Bride Family,False,False,False,Jain,confirmed
+G013,Divya Kapoor,FAM-SHARMA,Bride Family,False,False,False,,confirmed
+G014,Shreya Rao,FAM-SHARMA,Bride Family,False,False,False,,confirmed
+G015,Usha Iyer,FAM-SHARMA,Bride Family,False,False,False,Vegetarian,confirmed
+G016,Neha Kulkarni,FAM-SHARMA,Bride Family,False,False,False,Vegan,confirmed
+G017,Usha Kapoor,FAM-KAPOOR,Groom Family,True,False,True,Gluten-Free,confirmed
+G018,Neha Rao,FAM-KAPOOR,Groom Family,False,False,True,Nut-Free,confirmed
+G019,Sneha Iyer,FAM-KAPOOR,Groom Family,False,True,True,Jain,confirmed
+G020,Aditi Kulkarni,FAM-KAPOOR,Groom Family,False,False,False,,confirmed
+G021,Ananya Kapoor,FAM-KAPOOR,Groom Family,True,False,False,,confirmed
+G022,Kavita Rao,FAM-KAPOOR,Groom Family,False,False,False,Vegetarian,confirmed
+G023,Sunita Iyer,FAM-KAPOOR,Groom Family,False,False,False,Vegan,confirmed
+G024,Kamla Kulkarni,FAM-KAPOOR,Groom Family,False,False,False,Gluten-Free,confirmed
+G025,Meera Kapoor,FAM-KAPOOR,Groom Family,True,False,False,Nut-Free,confirmed
+G026,Pooja Rao,FAM-KAPOOR,Groom Family,False,False,False,Jain,confirmed
+G027,Ritu Iyer,FAM-KAPOOR,Groom Family,False,False,False,,confirmed
+G028,Lata Kulkarni,FAM-KAPOOR,Groom Family,False,False,False,,confirmed
+G029,Priya Kapoor,FAM-KAPOOR,Groom Family,False,False,False,Vegetarian,confirmed
+G030,Divya Rao,FAM-KAPOOR,Groom Family,False,False,False,Vegan,confirmed
+G031,Shreya Iyer,FAM-KAPOOR,Groom Family,False,False,False,Gluten-Free,confirmed
+G032,Usha Kulkarni,FAM-KAPOOR,Groom Family,False,False,False,Nut-Free,confirmed
+G033,Shreya Kapoor,FAM-MEHTA,Maternal Family,True,False,False,Jain,confirmed
+G034,Usha Rao,FAM-MEHTA,Maternal Family,False,True,False,,confirmed
+G035,Neha Iyer,FAM-MEHTA,Maternal Family,False,False,False,,confirmed
+G036,Sneha Kulkarni,FAM-MEHTA,Maternal Family,False,False,False,Vegetarian,confirmed
+G037,Aditi Kapoor,FAM-MEHTA,Maternal Family,True,False,False,Vegan,confirmed
+G038,Ananya Rao,FAM-MEHTA,Maternal Family,False,False,False,Gluten-Free,confirmed
+G039,Kavita Iyer,FAM-MEHTA,Maternal Family,False,False,False,Nut-Free,confirmed
+G040,Sunita Kulkarni,FAM-MEHTA,Maternal Family,False,False,False,Jain,confirmed
+G041,Kamla Kapoor,FAM-MEHTA,Maternal Family,True,False,False,,confirmed
+G042,Meera Rao,FAM-MEHTA,Maternal Family,False,False,False,,confirmed
+G043,Pooja Iyer,FAM-MEHTA,Maternal Family,False,False,False,Vegetarian,confirmed
+G044,Ritu Kulkarni,FAM-MEHTA,Maternal Family,False,False,False,Vegan,confirmed
+G045,Sneha Kulkarni,FAM-VERMA,Paternal Family,True,False,False,Gluten-Free,confirmed
+G046,Aditi Kapoor,FAM-VERMA,Paternal Family,False,False,False,Nut-Free,confirmed
+G047,Ananya Rao,FAM-VERMA,Paternal Family,False,False,False,Jain,confirmed
+G048,Kavita Iyer,FAM-VERMA,Paternal Family,False,False,False,,confirmed
+G049,Sunita Kulkarni,FAM-VERMA,Paternal Family,True,False,False,,confirmed
+G050,Kamla Kapoor,FAM-VERMA,Paternal Family,False,False,False,Vegetarian,confirmed
+G051,Meera Rao,FAM-VERMA,Paternal Family,False,False,False,Vegan,confirmed
+G052,Pooja Iyer,FAM-VERMA,Paternal Family,False,True,False,Gluten-Free,confirmed
+G053,Ritu Kulkarni,FAM-VERMA,Paternal Family,True,False,False,Nut-Free,confirmed
+G054,Lata Kapoor,FAM-VERMA,Paternal Family,False,False,False,Jain,confirmed
+G055,Priya Rao,FAM-VERMA,Paternal Family,False,False,False,,confirmed
+G056,Divya Iyer,FAM-VERMA,Paternal Family,False,False,False,,confirmed
+G057,Kavita Iyer,FAM-PATEL,Close Relatives,True,False,False,Vegetarian,confirmed
+G058,Sunita Kulkarni,FAM-PATEL,Close Relatives,False,False,False,Vegan,confirmed
+G059,Kamla Kapoor,FAM-PATEL,Close Relatives,False,False,False,Gluten-Free,confirmed
+G060,Meera Rao,FAM-PATEL,Close Relatives,False,False,False,Nut-Free,confirmed
+G061,Pooja Iyer,FAM-PATEL,Close Relatives,True,False,False,Jain,confirmed
+G062,Ritu Kulkarni,FAM-PATEL,Close Relatives,False,False,False,,confirmed
+G063,Lata Kapoor,FAM-PATEL,Close Relatives,False,False,False,,confirmed
+G064,Priya Rao,FAM-PATEL,Close Relatives,False,False,False,Vegetarian,confirmed
+G065,Divya Iyer,FAM-PATEL,Close Relatives,True,False,False,Vegan,confirmed
+G066,Shreya Kulkarni,FAM-PATEL,Close Relatives,False,False,False,Gluten-Free,confirmed
+G067,Usha Kapoor,FAM-PATEL,Close Relatives,False,False,False,Nut-Free,confirmed
+G068,Neha Rao,FAM-PATEL,Close Relatives,False,False,False,Jain,confirmed
+G069,Meera Rao,FAM-RAO,Family Friends,True,False,False,,confirmed
+G070,Pooja Iyer,FAM-RAO,Family Friends,False,False,False,,confirmed
+G071,Ritu Kulkarni,FAM-RAO,Family Friends,False,True,False,Vegetarian,confirmed
+G072,Lata Kapoor,FAM-RAO,Family Friends,False,False,False,Vegan,confirmed
+G073,Priya Rao,FAM-RAO,Family Friends,True,False,False,Gluten-Free,confirmed
+G074,Divya Iyer,FAM-RAO,Family Friends,False,False,False,Nut-Free,confirmed
+G075,Shreya Kulkarni,FAM-RAO,Family Friends,False,False,False,Jain,confirmed
+G076,Usha Kapoor,FAM-RAO,Family Friends,False,False,False,,confirmed
+G077,Neha Rao,FAM-RAO,Family Friends,True,False,False,,confirmed
+G078,Sneha Iyer,FAM-RAO,Family Friends,False,False,False,Vegetarian,confirmed
+G079,Aditi Kulkarni,FAM-RAO,Family Friends,False,False,False,Vegan,confirmed
+G080,Ananya Kapoor,FAM-RAO,Family Friends,False,False,False,Gluten-Free,confirmed
+G081,Lata Kapoor,FRD-COLLEGE,College Friends,False,False,False,Nut-Free,confirmed
+G082,Priya Rao,FRD-COLLEGE,College Friends,False,False,False,Jain,confirmed
+G083,Divya Iyer,FRD-COLLEGE,College Friends,False,False,False,,confirmed
+G084,Shreya Kulkarni,FRD-COLLEGE,College Friends,False,False,False,,confirmed
+G085,Usha Kapoor,FRD-COLLEGE,College Friends,False,False,False,Vegetarian,confirmed
+G086,Neha Rao,FRD-COLLEGE,College Friends,False,False,False,Vegan,confirmed
+G087,Sneha Iyer,FRD-COLLEGE,College Friends,False,False,False,Gluten-Free,confirmed
+G088,Aditi Kulkarni,FRD-COLLEGE,College Friends,False,False,False,Nut-Free,confirmed
+G089,Ananya Kapoor,FRD-COLLEGE,College Friends,False,False,False,Jain,confirmed
+G090,Kavita Rao,FRD-COLLEGE,College Friends,False,False,False,,confirmed
+G091,Sunita Iyer,FRD-COLLEGE,College Friends,False,False,False,,confirmed
+G092,Kamla Kulkarni,FRD-COLLEGE,College Friends,False,False,False,Vegetarian,confirmed
+G093,Meera Kapoor,FRD-COLLEGE,College Friends,False,False,False,Vegan,confirmed
+G094,Pooja Rao,FRD-COLLEGE,College Friends,False,False,False,Gluten-Free,confirmed
+G095,Priya Khanna,FRD-WORK,Colleagues,True,False,False,Nut-Free,confirmed
+G096,Divya Verma,FRD-WORK,Colleagues,False,False,False,Jain,confirmed
+G097,Shreya Nair,FRD-WORK,Colleagues,False,False,False,,confirmed
+G098,Usha Bhatia,FRD-WORK,Colleagues,False,False,False,,confirmed
+G099,Neha Khanna,FRD-WORK,Colleagues,True,False,False,Vegetarian,confirmed
+G100,Sneha Verma,FRD-WORK,Colleagues,False,False,False,Vegan,confirmed
+G101,Aditi Nair,FRD-WORK,Colleagues,False,False,False,Gluten-Free,confirmed
+G102,Ananya Bhatia,FRD-WORK,Colleagues,False,False,False,Nut-Free,confirmed
+G103,Kavita Khanna,FRD-WORK,Colleagues,True,False,False,Jain,confirmed
+G104,Sunita Verma,FRD-WORK,Colleagues,False,False,False,,confirmed
+G105,Kamla Nair,FRD-WORK,Colleagues,False,False,False,,confirmed
+G106,Meera Bhatia,FRD-WORK,Colleagues,False,False,False,Vegetarian,confirmed
+G107,Pooja Khanna,FRD-WORK,Colleagues,False,False,False,Vegan,confirmed
+G108,Ritu Verma,FRD-WORK,Colleagues,False,False,False,Gluten-Free,confirmed
+G109,Divya Kulkarni,VIP-HONOR,Honored Guests,True,True,True,Nut-Free,confirmed
+G110,Shreya Kapoor,VIP-HONOR,Honored Guests,False,False,True,Jain,confirmed
+G111,Usha Rao,VIP-HONOR,Honored Guests,False,False,True,,confirmed
+G112,Neha Iyer,VIP-HONOR,Honored Guests,False,False,True,,confirmed
+G113,Sneha Kulkarni,VIP-HONOR,Honored Guests,True,False,True,Vegetarian,confirmed
+G114,Aditi Kapoor,VIP-HONOR,Honored Guests,False,False,True,Vegan,confirmed
+G115,Ananya Rao,VIP-HONOR,Honored Guests,False,False,True,Gluten-Free,confirmed
+G116,Kavita Iyer,VIP-HONOR,Honored Guests,False,False,True,Nut-Free,confirmed
+G117,Sunita Kulkarni,VIP-HONOR,Honored Guests,True,False,True,Jain,confirmed
+G118,Kamla Kapoor,VIP-HONOR,Honored Guests,False,False,True,,confirmed
+G119,Meera Rao,VIP-HONOR,Honored Guests,False,False,True,,confirmed
+G120,Pooja Iyer,VIP-HONOR,Honored Guests,False,False,True,Vegetarian,confirmed

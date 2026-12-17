@@ -1,0 +1,1542 @@
+{
+  "event_name": "The Sharma Wedding",
+  "venue_name": "Royal Winter Pavilion, Udaipur",
+  "event_date": "2026-12-20",
+  "tables": [
+    {
+      "table_id": "T01",
+      "table_name": "Imperial Lotus (VIP 1)",
+      "capacity": 10,
+      "zone": "VIP",
+      "is_accessible": true,
+      "location_x": 160,
+      "location_y": 100
+    },
+    {
+      "table_id": "T02",
+      "table_name": "Sapphire Crest (VIP 2)",
+      "capacity": 10,
+      "zone": "VIP",
+      "is_accessible": false,
+      "location_x": 380,
+      "location_y": 100
+    },
+    {
+      "table_id": "T03",
+      "table_name": "Hearthside Rose (Warm 1)",
+      "capacity": 10,
+      "zone": "Warm",
+      "is_accessible": true,
+      "location_x": 600,
+      "location_y": 100
+    },
+    {
+      "table_id": "T04",
+      "table_name": "Amber Glow (Warm 2)",
+      "capacity": 10,
+      "zone": "Warm",
+      "is_accessible": true,
+      "location_x": 820,
+      "location_y": 100
+    },
+    {
+      "table_id": "T05",
+      "table_name": "Velvet Cedar (Warm 3)",
+      "capacity": 10,
+      "zone": "Warm",
+      "is_accessible": false,
+      "location_x": 160,
+      "location_y": 260
+    },
+    {
+      "table_id": "T06",
+      "table_name": "Winter Pavilion (Sheltered 1)",
+      "capacity": 10,
+      "zone": "Sheltered",
+      "is_accessible": true,
+      "location_x": 380,
+      "location_y": 260
+    },
+    {
+      "table_id": "T07",
+      "table_name": "Silver Canopy (Sheltered 2)",
+      "capacity": 10,
+      "zone": "Sheltered",
+      "is_accessible": false,
+      "location_x": 600,
+      "location_y": 260
+    },
+    {
+      "table_id": "T08",
+      "table_name": "Frost Alcove (Sheltered 3)",
+      "capacity": 10,
+      "zone": "Sheltered",
+      "is_accessible": false,
+      "location_x": 820,
+      "location_y": 260
+    },
+    {
+      "table_id": "T09",
+      "table_name": "Glacier Terrace (Standard 1)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": true,
+      "location_x": 160,
+      "location_y": 420
+    },
+    {
+      "table_id": "T10",
+      "table_name": "Snowdrop Court (Standard 2)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": true,
+      "location_x": 380,
+      "location_y": 420
+    },
+    {
+      "table_id": "T11",
+      "table_name": "Crystal Hall (Standard 3)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": false,
+      "location_x": 600,
+      "location_y": 420
+    },
+    {
+      "table_id": "T12",
+      "table_name": "Ivory Courtyard (Standard 4)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": false,
+      "location_x": 820,
+      "location_y": 420
+    },
+    {
+      "table_id": "T13",
+      "table_name": "North Star (Standard 5)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": false,
+      "location_x": 270,
+      "location_y": 560
+    },
+    {
+      "table_id": "T14",
+      "table_name": "Moonlit Veranda (Standard 6)",
+      "capacity": 10,
+      "zone": "Standard",
+      "is_accessible": false,
+      "location_x": 710,
+      "location_y": 560
+    }
+  ],
+  "guests": [
+    {
+      "guest_id": "G001",
+      "name": "Neha Kapoor",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G002",
+      "name": "Sneha Rao",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G003",
+      "name": "Aditi Iyer",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G004",
+      "name": "Ananya Kulkarni",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G005",
+      "name": "Kavita Kapoor",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": true,
+      "wheelchair_accessible": true,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G006",
+      "name": "Sunita Rao",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G007",
+      "name": "Kamla Iyer",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G008",
+      "name": "Meera Kulkarni",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G009",
+      "name": "Pooja Kapoor",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G010",
+      "name": "Ritu Rao",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G011",
+      "name": "Lata Iyer",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G012",
+      "name": "Priya Kulkarni",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G013",
+      "name": "Divya Kapoor",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G014",
+      "name": "Shreya Rao",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G015",
+      "name": "Usha Iyer",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G016",
+      "name": "Neha Kulkarni",
+      "group_id": "FAM-SHARMA",
+      "relationship": "Bride Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G017",
+      "name": "Usha Kapoor",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G018",
+      "name": "Neha Rao",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G019",
+      "name": "Sneha Iyer",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": true,
+      "vip_status": true,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G020",
+      "name": "Aditi Kulkarni",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G021",
+      "name": "Ananya Kapoor",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G022",
+      "name": "Kavita Rao",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G023",
+      "name": "Sunita Iyer",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G024",
+      "name": "Kamla Kulkarni",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G025",
+      "name": "Meera Kapoor",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G026",
+      "name": "Pooja Rao",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G027",
+      "name": "Ritu Iyer",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G028",
+      "name": "Lata Kulkarni",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G029",
+      "name": "Priya Kapoor",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G030",
+      "name": "Divya Rao",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G031",
+      "name": "Shreya Iyer",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G032",
+      "name": "Usha Kulkarni",
+      "group_id": "FAM-KAPOOR",
+      "relationship": "Groom Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G033",
+      "name": "Shreya Kapoor",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G034",
+      "name": "Usha Rao",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": true,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G035",
+      "name": "Neha Iyer",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G036",
+      "name": "Sneha Kulkarni",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G037",
+      "name": "Aditi Kapoor",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G038",
+      "name": "Ananya Rao",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G039",
+      "name": "Kavita Iyer",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G040",
+      "name": "Sunita Kulkarni",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G041",
+      "name": "Kamla Kapoor",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G042",
+      "name": "Meera Rao",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G043",
+      "name": "Pooja Iyer",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G044",
+      "name": "Ritu Kulkarni",
+      "group_id": "FAM-MEHTA",
+      "relationship": "Maternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G045",
+      "name": "Sneha Kulkarni",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G046",
+      "name": "Aditi Kapoor",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G047",
+      "name": "Ananya Rao",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G048",
+      "name": "Kavita Iyer",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G049",
+      "name": "Sunita Kulkarni",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G050",
+      "name": "Kamla Kapoor",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G051",
+      "name": "Meera Rao",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G052",
+      "name": "Pooja Iyer",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": true,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G053",
+      "name": "Ritu Kulkarni",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G054",
+      "name": "Lata Kapoor",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G055",
+      "name": "Priya Rao",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G056",
+      "name": "Divya Iyer",
+      "group_id": "FAM-VERMA",
+      "relationship": "Paternal Family",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G057",
+      "name": "Kavita Iyer",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G058",
+      "name": "Sunita Kulkarni",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G059",
+      "name": "Kamla Kapoor",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G060",
+      "name": "Meera Rao",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G061",
+      "name": "Pooja Iyer",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G062",
+      "name": "Ritu Kulkarni",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G063",
+      "name": "Lata Kapoor",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G064",
+      "name": "Priya Rao",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G065",
+      "name": "Divya Iyer",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G066",
+      "name": "Shreya Kulkarni",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G067",
+      "name": "Usha Kapoor",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G068",
+      "name": "Neha Rao",
+      "group_id": "FAM-PATEL",
+      "relationship": "Close Relatives",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G069",
+      "name": "Meera Rao",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G070",
+      "name": "Pooja Iyer",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G071",
+      "name": "Ritu Kulkarni",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": true,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G072",
+      "name": "Lata Kapoor",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G073",
+      "name": "Priya Rao",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G074",
+      "name": "Divya Iyer",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G075",
+      "name": "Shreya Kulkarni",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G076",
+      "name": "Usha Kapoor",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G077",
+      "name": "Neha Rao",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G078",
+      "name": "Sneha Iyer",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G079",
+      "name": "Aditi Kulkarni",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G080",
+      "name": "Ananya Kapoor",
+      "group_id": "FAM-RAO",
+      "relationship": "Family Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G081",
+      "name": "Lata Kapoor",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G082",
+      "name": "Priya Rao",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G083",
+      "name": "Divya Iyer",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G084",
+      "name": "Shreya Kulkarni",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G085",
+      "name": "Usha Kapoor",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G086",
+      "name": "Neha Rao",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G087",
+      "name": "Sneha Iyer",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G088",
+      "name": "Aditi Kulkarni",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G089",
+      "name": "Ananya Kapoor",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G090",
+      "name": "Kavita Rao",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G091",
+      "name": "Sunita Iyer",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G092",
+      "name": "Kamla Kulkarni",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G093",
+      "name": "Meera Kapoor",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G094",
+      "name": "Pooja Rao",
+      "group_id": "FRD-COLLEGE",
+      "relationship": "College Friends",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G095",
+      "name": "Priya Khanna",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G096",
+      "name": "Divya Verma",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G097",
+      "name": "Shreya Nair",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G098",
+      "name": "Usha Bhatia",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G099",
+      "name": "Neha Khanna",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G100",
+      "name": "Sneha Verma",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G101",
+      "name": "Aditi Nair",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G102",
+      "name": "Ananya Bhatia",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G103",
+      "name": "Kavita Khanna",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G104",
+      "name": "Sunita Verma",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G105",
+      "name": "Kamla Nair",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G106",
+      "name": "Meera Bhatia",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G107",
+      "name": "Pooja Khanna",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G108",
+      "name": "Ritu Verma",
+      "group_id": "FRD-WORK",
+      "relationship": "Colleagues",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": false,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G109",
+      "name": "Divya Kulkarni",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": true,
+      "wheelchair_accessible": true,
+      "vip_status": true,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G110",
+      "name": "Shreya Kapoor",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G111",
+      "name": "Usha Rao",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G112",
+      "name": "Neha Iyer",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G113",
+      "name": "Sneha Kulkarni",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G114",
+      "name": "Aditi Kapoor",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Vegan",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G115",
+      "name": "Ananya Rao",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Gluten-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G116",
+      "name": "Kavita Iyer",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Nut-Free",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G117",
+      "name": "Sunita Kulkarni",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": true,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Jain",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G118",
+      "name": "Kamla Kapoor",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G119",
+      "name": "Meera Rao",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "",
+      "attendance_status": "confirmed"
+    },
+    {
+      "guest_id": "G120",
+      "name": "Pooja Iyer",
+      "group_id": "VIP-HONOR",
+      "relationship": "Honored Guests",
+      "is_elderly": false,
+      "wheelchair_accessible": false,
+      "vip_status": true,
+      "dietary_notes": "Vegetarian",
+      "attendance_status": "confirmed"
+    }
+  ],
+  "constraints": {
+    "together": [
+      [
+        "G001",
+        "G002",
+        "G003",
+        "G004"
+      ],
+      [
+        "G017",
+        "G018",
+        "G019",
+        "G020"
+      ],
+      [
+        "G033",
+        "G034",
+        "G035"
+      ],
+      [
+        "G045",
+        "G046",
+        "G047"
+      ],
+      [
+        "G069",
+        "G070",
+        "G071"
+      ],
+      [
+        "G081",
+        "G082",
+        "G083",
+        "G084"
+      ],
+      [
+        "G109",
+        "G110",
+        "G111"
+      ]
+    ],
+    "separate": [
+      [
+        "G010",
+        "G025"
+      ],
+      [
+        "G040",
+        "G058"
+      ],
+      [
+        "G085",
+        "G097"
+      ],
+      [
+        "G061",
+        "G074"
+      ]
+    ],
+    "preferred_zones": {
+      "G001": [
+        "VIP"
+      ],
+      "G017": [
+        "VIP"
+      ],
+      "G005": [
+        "Warm",
+        "Sheltered"
+      ],
+      "G034": [
+        "Warm",
+        "Sheltered"
+      ],
+      "G052": [
+        "Sheltered",
+        "Warm"
+      ],
+      "G109": [
+        "VIP",
+        "Warm"
+      ],
+      "G112": [
+        "VIP"
+      ]
+    }
+  }
+}

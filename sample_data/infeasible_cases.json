@@ -1,0 +1,159 @@
+{
+  "insufficient_capacity": {
+    "tables": [
+      {
+        "table_id": "T1",
+        "table_name": "Table 1",
+        "capacity": 2,
+        "zone": "Standard",
+        "is_accessible": true,
+        "location_x": 100,
+        "location_y": 100
+      }
+    ],
+    "guests": [
+      {
+        "guest_id": "G1",
+        "name": "Guest 1",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G2",
+        "name": "Guest 2",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G3",
+        "name": "Guest 3",
+        "attendance_status": "confirmed"
+      }
+    ],
+    "constraints": {
+      "together": [],
+      "separate": [],
+      "preferred_zones": {}
+    }
+  },
+  "oversized_together_group": {
+    "tables": [
+      {
+        "table_id": "T1",
+        "table_name": "Table 1",
+        "capacity": 3,
+        "zone": "Standard",
+        "is_accessible": true,
+        "location_x": 100,
+        "location_y": 100
+      },
+      {
+        "table_id": "T2",
+        "table_name": "Table 2",
+        "capacity": 3,
+        "zone": "Standard",
+        "is_accessible": true,
+        "location_x": 300,
+        "location_y": 100
+      }
+    ],
+    "guests": [
+      {
+        "guest_id": "G1",
+        "name": "Guest 1",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G2",
+        "name": "Guest 2",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G3",
+        "name": "Guest 3",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G4",
+        "name": "Guest 4",
+        "attendance_status": "confirmed"
+      }
+    ],
+    "constraints": {
+      "together": [
+        [
+          "G1",
+          "G2",
+          "G3",
+          "G4"
+        ]
+      ],
+      "separate": [],
+      "preferred_zones": {}
+    }
+  },
+  "contradictory_constraints": {
+    "tables": [
+      {
+        "table_id": "T1",
+        "table_name": "Table 1",
+        "capacity": 4,
+        "zone": "Standard",
+        "is_accessible": true,
+        "location_x": 100,
+        "location_y": 100
+      }
+    ],
+    "guests": [
+      {
+        "guest_id": "G1",
+        "name": "Guest 1",
+        "attendance_status": "confirmed"
+      },
+      {
+        "guest_id": "G2",
+        "name": "Guest 2",
+        "attendance_status": "confirmed"
+      }
+    ],
+    "constraints": {
+      "together": [
+        [
+          "G1",
+          "G2"
+        ]
+      ],
+      "separate": [
+        [
+          "G1",
+          "G2"
+        ]
+      ],
+      "preferred_zones": {}
+    }
+  },
+  "no_accessible_table": {
+    "tables": [
+      {
+        "table_id": "T1",
+        "table_name": "Table 1",
+        "capacity": 4,
+        "zone": "Standard",
+        "is_accessible": false,
+        "location_x": 100,
+        "location_y": 100
+      }
+    ],
+    "guests": [
+      {
+        "guest_id": "G1",
+        "name": "Wheelchair Guest",
+        "wheelchair_accessible": true,
+        "attendance_status": "confirmed"
+      }
+    ],
+    "constraints": {
+      "together": [],
+      "separate": [],
+      "preferred_zones": {}
+    }
+  }
+}

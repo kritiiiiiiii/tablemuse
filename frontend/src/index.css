@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --tm-midnight-navy: #172b43;
+  --tm-glacier-blue: #7598b8;
+  --tm-ice-blue: #b9d0e3;
+  --tm-frost-white: #e8eff5;
+  --tm-snow-white: #f8fafc;
+  --tm-silver: #a8b2c0;
+  --tm-champagne: #d7c8b3;
+}
+
+body {
+  margin: 0;
+  background-color: var(--tm-frost-white);
+  color: var(--tm-midnight-navy);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
