@@ -346,9 +346,9 @@ describe("TableMuse core screens", () => {
 
     await waitFor(() => {
       expect(screen.getByText("Visual Seating Chart")).toBeInTheDocument();
+      expect(screen.getByText("Imperial Lotus (VIP 1)")).toBeInTheDocument();
+      expect(screen.getByText("Aarav Sharma")).toBeInTheDocument();
     });
-    expect(screen.getByText("Imperial Lotus (VIP 1)")).toBeInTheDocument();
-    expect(screen.getByText("Aarav Sharma")).toBeInTheDocument();
 
     // Navigate to Arrangements page via sidebar link
     fireEvent.click(screen.getByRole("link", { name: /Arrangements/i }));
