@@ -365,6 +365,80 @@ describe("TableMuse core screens", () => {
     });
   });
 
+  it("shows validation summary for the selected export arrangement and revalidates it", async () => {
+    let arr2RunCount = 0;
+    const fetchMock = mockWorkspaceFetch((url) => {
+      if (url.includes("/events/EVT-1/validate?arrangement_id=ARR002")) {
+        arr2RunCount += 1;
+        const report: ValidationReport =
+          arr2RunCount === 1
+            ? {
+                ...SAMPLE_VALIDATION,
+                is_valid: false,
+                constraint_violations: 1,
+                preference_score: 94,
+                violations: [
+                  {
+                    rule: "accessibility",
+                    message: "Guest G001 requires an accessible table.",
+                    guest_ids: ["G001"],
+                    table_id: "T02",
+                  },
+                ],
+              }
+            : {
+                ...SAMPLE_VALIDATION,
+                is_valid: true,
+                constraint_violations: 0,
+                preference_score: 95,
+                violations: [],
+              };
+        return new Response(JSON.stringify(report), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+        });
+      }
+      return null;
+    });
+
+    render(
+      <MemoryRouter initialEntries={["/export"]}>
+        <AppRoutes />
+      </MemoryRouter>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByText("Validation Summary — ARR001")).toBeInTheDocument();
+      expect(screen.getByText("88/100")).toBeInTheDocument();
+    });
+
+    fireEvent.change(screen.getByLabelText(/Arrangement Version to Export/i), {
+      target: { value: "ARR002" },
+    });
+
+    await waitFor(() => {
+      expect(screen.getByText("Validation Summary — ARR002")).toBeInTheDocument();
+      expect(screen.getByText("94/100")).toBeInTheDocument();
+      expect(
+        screen.getByText(/Guest G001 requires an accessible table\./i)
+      ).toBeInTheDocument();
+    });
+
+    fireEvent.click(screen.getByRole("button", { name: /Run Validation/i }));
+
+    await waitFor(() => {
+      expect(screen.getByText("95/100")).toBeInTheDocument();
+      expect(screen.getByText("Valid Arrangement")).toBeInTheDocument();
+    });
+
+    expect(
+      fetchMock.mock.calls.filter(([u, init]) =>
+        String(u).includes("/events/EVT-1/validate?arrangement_id=ARR002") &&
+        init?.method === "POST"
+      ).length
+    ).toBe(2);
+  });
+
   it("surfaces backend error banner when API calls fail", async () => {
     vi.spyOn(globalThis, "fetch").mockResolvedValue(
       new Response(JSON.stringify({ detail: "Backend unavailable" }), {

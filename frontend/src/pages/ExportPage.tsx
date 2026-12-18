@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { FileDown, ShieldCheck } from "lucide-react";
 import { COLORS } from "../theme/tokens";
@@ -6,12 +6,73 @@ import { api } from "../services/api";
 import { formatApiError, useWorkspace } from "../hooks/useEventWorkspace";
 import { EmptyState } from "../components/common/EmptyState";
 import { ValidityBadge } from "../components/common/StatusBadge";
+import type { ValidationReport } from "../types/seating";
+
+interface SelectedValidationState {
+  eventId: string;
+  arrangementId: string;
+  report: ValidationReport;
+}
 
 export function ExportPage() {
   const { activeEvent, arrangements, validation, refreshWorkspace, pushToast } =
     useWorkspace();
   const [selectedArrId, setSelectedArrId] = useState<string>("");
+  const [selectedValidation, setSelectedValidation] =
+    useState<SelectedValidationState | null>(null);
+  const [loadingValidation, setLoadingValidation] = useState(false);
+  const [validating, setValidating] = useState(false);
+  const [validationError, setValidationError] = useState<string | null>(null);
   const [downloading, setDownloading] = useState(false);
+
+  const eventId = activeEvent?.event_id ?? "";
+  const activeArrangementId = activeEvent?.active_arrangement_id ?? "";
+  const effectiveSelectedId =
+    selectedArrId && arrangements.some((a) => a.arrangement_id === selectedArrId)
+      ? selectedArrId
+      : "";
+  const targetArrangementId = effectiveSelectedId || activeArrangementId;
+  const isActiveSelected = Boolean(
+    targetArrangementId && targetArrangementId === activeArrangementId
+  );
+
+  useEffect(() => {
+    if (!eventId || !targetArrangementId || isActiveSelected) {
+      setLoadingValidation(false);
+      setValidationError(null);
+      return;
+    }
+
+    let cancelled = false;
+    setLoadingValidation(true);
+    setValidationError(null);
+
+    api
+      .validateArrangement(eventId, targetArrangementId)
+      .then((report) => {
+        if (!cancelled) {
+          setSelectedValidation({
+            eventId,
+            arrangementId: targetArrangementId,
+            report,
+          });
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) {
+          setValidationError(formatApiError(err));
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setLoadingValidation(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [eventId, targetArrangementId, isActiveSelected]);
 
   if (!activeEvent) {
     return (
@@ -32,19 +93,42 @@ export function ExportPage() {
     );
   }
 
-  const targetArrangementId =
-    selectedArrId || activeEvent.active_arrangement_id || "";
+  const matchesSelected =
+    selectedValidation?.eventId === eventId &&
+    selectedValidation?.arrangementId === targetArrangementId;
+  const displayedValidation = matchesSelected
+    ? selectedValidation.report
+    : isActiveSelected
+    ? validation
+    : null;
 
   const handleRevalidate = async () => {
+    if (!targetArrangementId) return;
+    setValidating(true);
+    setValidationError(null);
     try {
-      await api.validateArrangement(
+      const report = await api.validateArrangement(
         activeEvent.event_id,
-        targetArrangementId || undefined
+        targetArrangementId
       );
-      await refreshWorkspace(activeEvent.event_id);
-      pushToast("success", "Validation completed against all hard constraints.");
+      setSelectedValidation({
+        eventId: activeEvent.event_id,
+        arrangementId: targetArrangementId,
+        report,
+      });
+      if (isActiveSelected) {
+        await refreshWorkspace(activeEvent.event_id);
+      }
+      pushToast(
+        "success",
+        `Validation completed for ${targetArrangementId} against all hard constraints.`
+      );
     } catch (err) {
-      pushToast("error", formatApiError(err));
+      const msg = formatApiError(err);
+      setValidationError(msg);
+      pushToast("error", msg);
+    } finally {
+      setValidating(false);
     }
   };
 
@@ -89,12 +173,13 @@ export function ExportPage() {
         <div className="flex flex-wrap gap-2.5">
           <button
             type="button"
-            disabled={!targetArrangementId}
+            disabled={validating || !targetArrangementId}
             onClick={() => void handleRevalidate()}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium border bg-white hover:bg-slate-50 disabled:opacity-50"
             style={{ borderColor: COLORS.silver }}
           >
-            <ShieldCheck className="w-4 h-4" /> Run Validation
+            <ShieldCheck className="w-4 h-4" />
+            {validating ? "Validating..." : "Run Validation"}
           </button>
           <button
             type="button"
@@ -133,11 +218,31 @@ export function ExportPage() {
         </div>
       )}
 
-      {!validation ? (
+      {!targetArrangementId ? (
         <EmptyState
           icon={<ShieldCheck className="w-6 h-6" />}
           title="No Arrangement Generated"
           description="Generate a seating arrangement to view validation metrics and export CSV plans."
+        />
+      ) : loadingValidation && !displayedValidation ? (
+        <div
+          className="rounded-xl border p-6 shadow-sm text-sm text-slate-600"
+          style={{ backgroundColor: COLORS.snowWhite, borderColor: COLORS.silver }}
+        >
+          Validating {targetArrangementId}...
+        </div>
+      ) : validationError && !displayedValidation ? (
+        <div
+          role="alert"
+          className="rounded-xl border border-rose-200 bg-rose-50 p-5 text-sm text-rose-900"
+        >
+          {validationError}
+        </div>
+      ) : !displayedValidation ? (
+        <EmptyState
+          icon={<ShieldCheck className="w-6 h-6" />}
+          title="Validation Report Unavailable"
+          description={`Run validation to load the constraint report for ${targetArrangementId}.`}
         />
       ) : (
         <div
@@ -145,23 +250,25 @@ export function ExportPage() {
           style={{ backgroundColor: COLORS.snowWhite, borderColor: COLORS.silver }}
         >
           <div className="flex items-center justify-between">
-            <h2 className="text-base font-semibold">Validation Summary</h2>
+            <h2 className="text-base font-semibold">
+              Validation Summary — {targetArrangementId}
+            </h2>
             <ValidityBadge
-              isValid={validation.is_valid}
-              violationsCount={validation.constraint_violations}
+              isValid={displayedValidation.is_valid}
+              violationsCount={displayedValidation.constraint_violations}
             />
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             {[
-              ["Total Guests", validation.total_guests],
-              ["Assigned Guests", validation.assigned_guests],
-              ["Unassigned Guests", validation.unassigned_guests],
-              ["Total Tables", validation.total_tables],
-              ["Occupied Seats", validation.occupied_seats],
-              ["Available Seats", validation.available_seats],
-              ["Hard Violations", validation.constraint_violations],
-              ["Preference Score", `${validation.preference_score}/100`],
+              ["Total Guests", displayedValidation.total_guests],
+              ["Assigned Guests", displayedValidation.assigned_guests],
+              ["Unassigned Guests", displayedValidation.unassigned_guests],
+              ["Total Tables", displayedValidation.total_tables],
+              ["Occupied Seats", displayedValidation.occupied_seats],
+              ["Available Seats", displayedValidation.available_seats],
+              ["Hard Violations", displayedValidation.constraint_violations],
+              ["Preference Score", `${displayedValidation.preference_score}/100`],
             ].map(([label, val]) => (
               <div
                 key={String(label)}
@@ -174,13 +281,13 @@ export function ExportPage() {
             ))}
           </div>
 
-          {validation.violations.length > 0 && (
+          {displayedValidation.violations.length > 0 && (
             <div className="rounded-lg border border-rose-200 bg-rose-50 p-4 space-y-2">
               <h3 className="text-sm font-semibold text-rose-900">
                 Hard Constraint Violations
               </h3>
               <ul className="list-disc pl-5 text-xs text-rose-800 space-y-1">
-                {validation.violations.map((v, i) => (
+                {displayedValidation.violations.map((v, i) => (
                   <li key={i}>
                     <strong>{v.rule}:</strong> {v.message}
                   </li>
